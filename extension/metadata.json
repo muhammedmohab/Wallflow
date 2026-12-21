@@ -1,0 +1,7 @@
+{
+  "uuid": "wallflow-panel@wallflow.local",
+  "name": "Wallflow",
+  "description": "Control your independent MPV and XVideo live wallpapers from the GNOME panel.",
+  "shell-version": ["46"],
+  "version": 1
+}
